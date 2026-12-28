@@ -34,7 +34,7 @@ Explorations in quantum computing with Qiskit, validated on simulators:
 ## Background
 
 - Bilingual IT Specialist, Kime Capital SL (remote) · Mar 2024 – Present
-- Inventory Specialist, Marubeni Corporation, Miami FL · 2025
+- IT Inventory Specialist (IT Support / Asset Management), Marubeni Corporation, Miami FL · Feb 2025 - Aug 2025
 - CySA+ trained (CompTIA) 
 - Open to IT / Networking / Systems roles in Chicago
 
